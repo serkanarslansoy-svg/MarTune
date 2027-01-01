@@ -1,6 +1,6 @@
 # MarTune
 
-Engineering Meets Music. Guitar • Clarinet • Oud
+Mühendislik Müzikle Buluşuyor. Gitar • Klarnet • Ud
 
 Gitar, sol klarnet ve ud için akor, transpoze, repertuar ve sahne uygulaması. Sunucu ve hesap gerektirmez, internetsiz çalışır.
 
