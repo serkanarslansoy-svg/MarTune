@@ -1,2 +1,2 @@
 /* Tarz listesi. Şarkılar burada değildir; her cihaza JSON arşivinden yüklenir. */
-self.MT_ARSIV={"cats": {"pop": "Türkçe pop", "nostalji": "Nostaljik pop", "rock": "Türkçe rock", "anadolu": "Anadolu rock", "alternatif": "Alternatif ve akustik", "ozgun": "Özgün müzik", "thm": "Türkü", "karadeniz": "Karadeniz", "tsm": "Türk sanat müziği", "arab": "Arabesk ve fantezi", "rap": "Rap", "yabanci": "Yabancı"}, "songs": []};
+self.MT_ARSIV={"cats": {"pop": "Türkçe pop", "nostalji": "Nostaljik pop", "rock": "Türkçe rock", "anadolu": "Anadolu rock", "alternatif": "Alternatif ve akustik", "ozgun": "Özgün müzik", "thm": "Türkü", "karadeniz": "Karadeniz", "tsm": "Türk sanat müziği", "arab": "Arabesk ve fantezi", "rap": "Rap", "yabanci": "Yabancı"}, "songs": [], "v": "45248805ec"};
