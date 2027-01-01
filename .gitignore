@@ -1,0 +1,5 @@
+# Şarkı sözü içeren dosyalar bu herkese açık depoya konmaz
+*.json
+MarTune.html
+MarTune_*.html
+*.zip
