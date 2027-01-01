@@ -17,3 +17,7 @@ Gitar, sol klarnet ve ud için akor, transpoze, repertuar ve sahne uygulaması. 
 ## Güncelleme
 
 Dosyalar doğrudan kök klasörden yayımlanır, derleme adımı yoktur. Her değişiklikte `sw.js` içindeki `V` değerini artır.
+
+## Telif
+
+MarTune kişisel çalışma ve eğitim amaçlı, ticari olmayan bir grup uygulamasıdır. Şarkı sözlerinin ve bestelerin bütün hakları hak sahiplerine aittir.
