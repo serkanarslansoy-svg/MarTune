@@ -10,7 +10,7 @@ Gitar, sol klarnet ve ud için akor, transpoze, repertuar ve sahne uygulaması. 
 
 1. Adresi telefonda aç. iPhone: Safari > Paylaş > Ana Ekrana Ekle. Android: Chrome menüsü > Uygulamayı yükle.
 2. Ana Sayfa'da "Şarkıları indir"e bas, grup parolasını bir kez gir.
-3. Repertuarları düzenli olarak "Yedek al" ile yedekle. Kayıtlar yalnızca o cihazda durur.
+3. Repertuar ekranındaki "Yedek al" ile düzenli yedek al. Kayıtlar yalnızca o cihazda durur.
 
 `arsiv.bin` şifrelidir (AES-256-GCM) ve yalnızca grup parolasıyla açılır. Parolayı, yedekleri ve açık arşiv dosyalarını bu depoya yüklemeyin.
 
